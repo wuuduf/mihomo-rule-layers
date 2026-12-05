@@ -1,0 +1,5 @@
+# Source: https://raw.githubusercontent.com/wuuduf/ruleset/main/claude-code.yaml
+# Attribution: https://github.com/wuuduf/mihomo-rule-layers#数据来源
+IP-CIDR,160.79.104.0/21,no-resolve
+IP-CIDR6,2607:6bc0::/32,no-resolve
+IP-ASN,399358,no-resolve
