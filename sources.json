@@ -1,0 +1,15 @@
+{
+  "ClaudeCode": "https://raw.githubusercontent.com/wuuduf/ruleset/main/claude-code.yaml",
+  "AI_domain": "https://raw.githubusercontent.com/viewer12/OverseasAI.list/main/rule/Clash/OverseasAI/OverseasAI.list",
+  "LocalAreaNetwork": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/LocalAreaNetwork.list",
+  "MergedAdOther": "https://raw.githubusercontent.com/wuuduf/mihomo-adblock-merged/main/rules/other.list",
+  "GoogleFCM": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/GoogleFCM.list",
+  "Apple": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Apple.list",
+  "Telegram": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Telegram.list",
+  "Netflix": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Netflix.list",
+  "ProxyMedia": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyMedia.list",
+  "ProxyLite": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyLite.list",
+  "CMBlog": "https://raw.githubusercontent.com/cmliu/ACL4SSR/main/Clash/CMBlog.list",
+  "ChinaDomain": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaDomain.list",
+  "adobe": "https://raw.githubusercontent.com/cmliu/ACL4SSR/main/Clash/adobe.list"
+}
